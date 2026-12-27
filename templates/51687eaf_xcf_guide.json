@@ -1,0 +1,621 @@
+{
+  "xcf": "/home/alex/Work/Panono/51687eaf_layout.xcf",
+  "canvas": [
+    14800,
+    9635
+  ],
+  "layers": [
+    {
+      "cam": 36,
+      "name": "cam36.jpg",
+      "guess": false,
+      "offset": [
+        7407,
+        3103
+      ],
+      "size": [
+        2536,
+        2302
+      ],
+      "angle_cw": -154.4,
+      "iou": 0.9879,
+      "corr": 0.96,
+      "mse": 0.00307
+    },
+    {
+      "cam": 35,
+      "name": "cam35.jpg",
+      "guess": false,
+      "offset": [
+        6102,
+        3248
+      ],
+      "size": [
+        2442,
+        2580
+      ],
+      "angle_cw": -56.06,
+      "iou": 0.9913,
+      "corr": 0.9756,
+      "mse": 0.00202
+    },
+    {
+      "cam": 34,
+      "name": "cam34.jpg",
+      "guess": false,
+      "offset": [
+        7871,
+        1790
+      ],
+      "size": [
+        2318,
+        2544
+      ],
+      "angle_cw": -62.98,
+      "iou": 0.9893,
+      "corr": 0.9939,
+      "mse": 0.00192
+    },
+    {
+      "cam": 33,
+      "name": "cam33.jpg",
+      "guess": false,
+      "offset": [
+        7128,
+        721
+      ],
+      "size": [
+        1658,
+        2142
+      ],
+      "angle_cw": 92.94,
+      "iou": 0.9937,
+      "corr": 0.9964,
+      "mse": 8e-05
+    },
+    {
+      "cam": 32,
+      "name": "cam32.jpg",
+      "guess": false,
+      "offset": [
+        5815,
+        1297
+      ],
+      "size": [
+        1608,
+        2106
+      ],
+      "angle_cw": 91.7,
+      "iou": 0.9931,
+      "corr": 0.9927,
+      "mse": 0.00026
+    },
+    {
+      "cam": 31,
+      "name": "cam31.jpg",
+      "guess": false,
+      "offset": [
+        6731,
+        2148
+      ],
+      "size": [
+        1848,
+        2276
+      ],
+      "angle_cw": 98.98,
+      "iou": 0.9917,
+      "corr": 0.9898,
+      "mse": 0.00213
+    },
+    {
+      "cam": 30,
+      "name": "cam30.jpg",
+      "guess": false,
+      "offset": [
+        2698,
+        1587
+      ],
+      "size": [
+        2522,
+        2266
+      ],
+      "angle_cw": -24.38,
+      "iou": 0.9952,
+      "corr": 0.9881,
+      "mse": 0.00042
+    },
+    {
+      "cam": 29,
+      "name": "cam29.jpg ?",
+      "guess": true,
+      "offset": [
+        3088,
+        446
+      ],
+      "size": [
+        2040,
+        2400
+      ],
+      "angle_cw": 105.42,
+      "iou": 0.9904,
+      "corr": 0.9984,
+      "mse": 2e-05
+    },
+    {
+      "cam": 28,
+      "name": "cam28.jpg",
+      "guess": false,
+      "offset": [
+        3707,
+        2740
+      ],
+      "size": [
+        1914,
+        2320
+      ],
+      "angle_cw": 79.26,
+      "iou": 0.9945,
+      "corr": 0.9949,
+      "mse": 0.0013
+    },
+    {
+      "cam": 27,
+      "name": "cam27.jpg",
+      "guess": false,
+      "offset": [
+        4575,
+        2970
+      ],
+      "size": [
+        2316,
+        2542
+      ],
+      "angle_cw": -116.18,
+      "iou": 0.9865,
+      "corr": 0.9873,
+      "mse": 0.00196
+    },
+    {
+      "cam": 26,
+      "name": "cam26.jpg",
+      "guess": false,
+      "offset": [
+        5564,
+        2626
+      ],
+      "size": [
+        1650,
+        2138
+      ],
+      "angle_cw": -92.46,
+      "iou": 0.993,
+      "corr": 0.9954,
+      "mse": 0.00138
+    },
+    {
+      "cam": 25,
+      "name": "cam25.jpg",
+      "guess": false,
+      "offset": [
+        4302,
+        1675
+      ],
+      "size": [
+        2110,
+        2440
+      ],
+      "angle_cw": -108.1,
+      "iou": 0.989,
+      "corr": 0.9922,
+      "mse": 0.00101
+    },
+    {
+      "cam": 24,
+      "name": "cam24.jpg",
+      "guess": false,
+      "offset": [
+        9140,
+        3269
+      ],
+      "size": [
+        2556,
+        2662
+      ],
+      "angle_cw": 51.84,
+      "iou": 0.9906,
+      "corr": 0.9654,
+      "mse": 0.00019
+    },
+    {
+      "cam": 23,
+      "name": "cam23.jpg",
+      "guess": false,
+      "offset": [
+        11025,
+        3479
+      ],
+      "size": [
+        2344,
+        2554
+      ],
+      "angle_cw": 117.78,
+      "iou": 0.9877,
+      "corr": 0.9575,
+      "mse": 0.00091
+    },
+    {
+      "cam": 22,
+      "name": "cam22.jpg",
+      "guess": false,
+      "offset": [
+        7162,
+        4308
+      ],
+      "size": [
+        2380,
+        2008
+      ],
+      "angle_cw": -166.18,
+      "iou": 0.9895,
+      "corr": 0.9577,
+      "mse": 0.00086
+    },
+    {
+      "cam": 21,
+      "name": "cam21.jpg",
+      "guess": false,
+      "offset": [
+        2045,
+        7315
+      ],
+      "size": [
+        2466,
+        2156
+      ],
+      "angle_cw": -160.48,
+      "iou": 0.9892,
+      "corr": 0.952,
+      "mse": 2e-05
+    },
+    {
+      "cam": 20,
+      "name": "cam20.jpg",
+      "guess": false,
+      "offset": [
+        2041,
+        6001
+      ],
+      "size": [
+        2564,
+        2374
+      ],
+      "angle_cw": -149.84,
+      "iou": 0.9865,
+      "corr": 0.7818,
+      "mse": 0.00012
+    },
+    {
+      "cam": 19,
+      "name": "cam19.jpg",
+      "guess": false,
+      "offset": [
+        599,
+        6327
+      ],
+      "size": [
+        2932,
+        2690
+      ],
+      "angle_cw": -147.42,
+      "iou": 0.9868,
+      "corr": 0.9265,
+      "mse": 0.00017
+    },
+    {
+      "cam": 18,
+      "name": "cam18.jpg",
+      "guess": false,
+      "offset": [
+        2884,
+        3110
+      ],
+      "size": [
+        1570,
+        2078
+      ],
+      "angle_cw": 89.42,
+      "iou": 0.9938,
+      "corr": 0.9838,
+      "mse": 0.00251
+    },
+    {
+      "cam": 17,
+      "name": "cam17.jpg",
+      "guess": false,
+      "offset": [
+        3481,
+        4398
+      ],
+      "size": [
+        2098,
+        1596
+      ],
+      "angle_cw": -178.5,
+      "iou": 0.9899,
+      "corr": 0.9727,
+      "mse": 0.00095
+    },
+    {
+      "cam": 16,
+      "name": "cam16.jpg",
+      "guess": false,
+      "offset": [
+        1488,
+        3577
+      ],
+      "size": [
+        2134,
+        1646
+      ],
+      "angle_cw": 177.28,
+      "iou": 0.9906,
+      "corr": 0.9621,
+      "mse": 0.00504
+    },
+    {
+      "cam": 15,
+      "name": "cam15.jpg",
+      "guess": false,
+      "offset": [
+        576,
+        4573
+      ],
+      "size": [
+        2410,
+        2034
+      ],
+      "angle_cw": -14.6,
+      "iou": 0.9925,
+      "corr": 0.943,
+      "mse": 0.00338
+    },
+    {
+      "cam": 14,
+      "name": "cam14.jpg",
+      "guess": false,
+      "offset": [
+        703,
+        5345
+      ],
+      "size": [
+        2618,
+        2378
+      ],
+      "angle_cw": 22.22,
+      "iou": 0.9935,
+      "corr": 0.9097,
+      "mse": 0.00084
+    },
+    {
+      "cam": 13,
+      "name": "cam13.jpg",
+      "guess": false,
+      "offset": [
+        1819,
+        4253
+      ],
+      "size": [
+        2824,
+        2572
+      ],
+      "angle_cw": -6.58,
+      "iou": 0.9949,
+      "corr": 0.9436,
+      "mse": 0.00188
+    },
+    {
+      "cam": 12,
+      "name": "cam12.jpg",
+      "guess": false,
+      "offset": [
+        8715,
+        2108
+      ],
+      "size": [
+        2454,
+        2582
+      ],
+      "angle_cw": -55.18,
+      "iou": 0.9914,
+      "corr": 0.9964,
+      "mse": 0.00138
+    },
+    {
+      "cam": 11,
+      "name": "cam11.jpg",
+      "guess": false,
+      "offset": [
+        8366,
+        971
+      ],
+      "size": [
+        2662,
+        2474
+      ],
+      "angle_cw": 31.5,
+      "iou": 0.9902,
+      "corr": 0.9951,
+      "mse": 0.00028
+    },
+    {
+      "cam": 10,
+      "name": "cam10.jpg",
+      "guess": false,
+      "offset": [
+        9932,
+        2610
+      ],
+      "size": [
+        2540,
+        2312
+      ],
+      "angle_cw": 26.54,
+      "iou": 0.9968,
+      "corr": 0.9944,
+      "mse": 0.00118
+    },
+    {
+      "cam": 9,
+      "name": "cam09.jpg",
+      "guess": false,
+      "offset": [
+        11201,
+        2168
+      ],
+      "size": [
+        2560,
+        2364
+      ],
+      "angle_cw": -150.98,
+      "iou": 0.9886,
+      "corr": 0.9821,
+      "mse": 0.00385
+    },
+    {
+      "cam": 8,
+      "name": "cam08.jpg",
+      "guess": false,
+      "offset": [
+        11753,
+        1092
+      ],
+      "size": [
+        2350,
+        2556
+      ],
+      "angle_cw": -117.72,
+      "iou": 0.9836,
+      "corr": 0.9826,
+      "mse": 0.00162
+    },
+    {
+      "cam": 7,
+      "name": "cam07.jpg",
+      "guess": false,
+      "offset": [
+        9957,
+        1303
+      ],
+      "size": [
+        2566,
+        2384
+      ],
+      "angle_cw": -149.12,
+      "iou": 0.9854,
+      "corr": 0.9903,
+      "mse": 0.00139
+    },
+    {
+      "cam": 6,
+      "name": "cam06.jpg",
+      "guess": false,
+      "offset": [
+        1454,
+        2531
+      ],
+      "size": [
+        2094,
+        1592
+      ],
+      "angle_cw": 179.1,
+      "iou": 0.9908,
+      "corr": 0.9553,
+      "mse": 0.00268
+    },
+    {
+      "cam": 5,
+      "name": "cam05.jpg",
+      "guess": false,
+      "offset": [
+        191,
+        3245
+      ],
+      "size": [
+        2104,
+        2474
+      ],
+      "angle_cw": -95.74,
+      "iou": 0.9938,
+      "corr": 0.9827,
+      "mse": 0.00271
+    },
+    {
+      "cam": 4,
+      "name": "cam04.jpg",
+      "guess": false,
+      "offset": [
+        1314,
+        1064
+      ],
+      "size": [
+        1710,
+        2180
+      ],
+      "angle_cw": -94.26,
+      "iou": 0.9919,
+      "corr": 0.9871,
+      "mse": 0.00016
+    },
+    {
+      "cam": 3,
+      "name": "cam03.jpg ?",
+      "guess": true,
+      "offset": [
+        10974,
+        143
+      ],
+      "size": [
+        2372,
+        1996
+      ],
+      "angle_cw": -13.52,
+      "iou": 0.9956,
+      "corr": 0.9986,
+      "mse": 2e-05
+    },
+    {
+      "cam": 2,
+      "name": "cam02.jpg",
+      "guess": false,
+      "offset": [
+        11724,
+        106
+      ],
+      "size": [
+        3524,
+        3512
+      ],
+      "angle_cw": 10.54,
+      "iou": 0.9929,
+      "corr": 0.9995,
+      "mse": 1e-05
+    },
+    {
+      "cam": 1,
+      "name": "cam01.jpg",
+      "guess": false,
+      "offset": [
+        181,
+        1594
+      ],
+      "size": [
+        2070,
+        2448
+      ],
+      "angle_cw": 75.38,
+      "iou": 0.994,
+      "corr": 0.9867,
+      "mse": 0.00037
+    }
+  ]
+}
