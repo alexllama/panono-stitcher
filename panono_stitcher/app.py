@@ -7,7 +7,7 @@ import sys
 import traceback
 
 from PySide6.QtCore import QObject, QSize, Qt, Signal
-from PySide6.QtGui import QFont, QImage, QImageReader, QPixmap
+from PySide6.QtGui import QFont, QIcon, QImage, QImageReader, QPixmap
 from PySide6.QtWidgets import (
     QApplication, QButtonGroup, QCheckBox, QComboBox, QDoubleSpinBox,
     QFileDialog, QFormLayout, QGroupBox, QHBoxLayout, QLabel, QLineEdit,
@@ -24,6 +24,7 @@ APP_DIR = os.path.dirname(PKG_DIR)
 DEFAULT_TEMPLATE = os.path.join(APP_DIR, 'templates', '51687eaf_xcf_guide.json')
 DEFAULT_ROOT = os.path.expanduser('~/Work/Panono')
 SETTINGS_PATH = os.path.expanduser('~/.config/panono-stitcher/settings.json')
+ICON_PATH = os.path.join(APP_DIR, 'assets', 'panono-stitcher.png')
 
 
 def load_settings():
@@ -197,6 +198,8 @@ class MainWindow(QMainWindow):
         self.refresh_device(silent=True)
 
     def _build_ui(self):
+        if os.path.exists(ICON_PATH):
+            self.setWindowIcon(QIcon(ICON_PATH))
         splitter = QSplitter(Qt.Horizontal)
         self.setCentralWidget(splitter)
         left = QWidget()
@@ -1156,6 +1159,10 @@ class MainWindow(QMainWindow):
 
 def main():
     app = QApplication(sys.argv)
+    app.setApplicationName('Panono Stitcher')
+    app.setDesktopFileName('PanonoStitcher')
+    if os.path.exists(ICON_PATH):
+        app.setWindowIcon(QIcon(ICON_PATH))
     win = MainWindow()
     win.show()
     sys.exit(app.exec())
