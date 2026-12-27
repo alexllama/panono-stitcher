@@ -99,12 +99,29 @@ def blur_box(x,k):
     return x
 
 def down2(x):
-    return 0.25*(x[0::2,0::2]+x[1::2,0::2]+x[0::2,1::2]+x[1::2,1::2])
-def up2(x):
-    h,w=x.shape[:2]
-    o=np.empty((2*h,2*w)+x.shape[2:],np.float32)
-    o[0::2,0::2]=x; o[0::2,1::2]=x; o[1::2,0::2]=x; o[1::2,1::2]=x
-    return blur_box(o,2)
+    # trim odd edge so 2x2 blocks align
+    h, w = x.shape[:2]
+    h2, w2 = h - (h % 2), w - (w % 2)
+    x = x[:h2, :w2]
+    return 0.25 * (x[0::2, 0::2] + x[1::2, 0::2] + x[0::2, 1::2] + x[1::2, 1::2])
+
+def up2(x, out_hw=None):
+    h, w = x.shape[:2]
+    oh, ow = (2*h, 2*w) if out_hw is None else out_hw
+    o = np.empty((2*h, 2*w) + x.shape[2:], np.float32)
+    o[0::2, 0::2] = x; o[0::2, 1::2] = x; o[1::2, 0::2] = x; o[1::2, 1::2] = x
+    o = blur_box(o, 2)
+    if o.shape[0] != oh or o.shape[1] != ow:
+        # pad/crop to exact target size (handles odd pyramid dimensions)
+        ohh, oww = o.shape[:2]
+        if ohh >= oh and oww >= ow:
+            o = o[:oh, :ow]
+        else:
+            pad_h = max(0, oh - ohh)
+            pad_w = max(0, ow - oww)
+            o = np.pad(o, ((0, pad_h), (0, pad_w)) + ((0, 0),) * (o.ndim - 2), mode='edge')
+            o = o[:oh, :ow]
+    return o
 def gauss_pyramid(x,levels):
     pyr=[]; cur=x
     for l in range(levels):
@@ -403,15 +420,16 @@ def main():
             pM=gauss_pyramid(M,args.levels); pW=gauss_pyramid(W,args.levels)
             ratios=[pM[l]/np.maximum(pW[l][:,:,None],1e-6) for l in range(args.levels)]
             for l in range(args.levels):
-                band=ratios[l] if l==args.levels-1 else ratios[l]-up2(ratios[l+1])
-                num[l]+=pW[l][:,:,None]*band; den[l]+=pW[l]
+                band = ratios[l] if l == args.levels-1 else ratios[l] - up2(ratios[l+1], ratios[l].shape[:2])
+                num[l] += pW[l][:,:,None] * band
+                den[l] += pW[l]
             del img,I,W,M,pM,pW,ratios
             if ci%9==0: print(f'  multiband cam {ci+1}/{len(cams)}',flush=True)
-        out=np.zeros_like(num[0])
-        for l in range(args.levels-1,-1,-1):
-            band=num[l]/np.maximum(den[l][:,:,None],1e-6)
-            out=band if l==args.levels-1 else up2(out)+band
-        merged,mask=out,den[0]>1e-6
+        out = np.zeros_like(num[0])
+        for l in range(args.levels-1, -1, -1):
+            band = num[l] / np.maximum(den[l][:,:,None], 1e-6)
+            out = band if l == args.levels-1 else up2(out, band.shape[:2]) + band
+        merged, mask = out, den[0] > 1e-6
 
     disp=tone_map(merged,args.tone,args.tone_mode,args.gamma)
     if args.sharpen>0:
